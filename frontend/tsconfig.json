@@ -1,0 +1,48 @@
+{
+    "compilerOptions": {
+        "target": "ES2021",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "outDir": "./build", 
+        "rootDir": "./src", 
+        "allowJs": true, 
+        "checkJs": true, 
+        "types": [
+            "node"
+        ],        
+        "baseUrl": "src",
+        "paths": {
+            "~/*": [
+                "*"
+            ],
+            "~/entities/*": [
+                "entities/*"
+            ],
+            "~/features/*": [
+                "features/*"
+            ],
+            "~/widgets/*": [
+                "widgets/*"
+            ],
+            "~/pages/*": [
+                "pages/*"
+            ],
+            "~/shared/*": [
+                "shared/*"
+            ]
+        }
+
+    },
+    "include": [
+        "src/**/*"
+    ],
+    "references": [
+        {
+            "path": "./tsconfig.eslint.json"
+        }
+    ]
+}
